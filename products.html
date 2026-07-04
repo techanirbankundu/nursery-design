@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Catalog - Shabnam Nursery | Symbol of Purity</title>
+    <meta name="description" content="Browse our complete list of premium fruit trees, grafted plants, and exotic species. Secure healthy varieties with pure pedigree lines at Shabnam Nursery.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1B5E20',
+                        secondary: '#2E7D32',
+                        accent: '#66BB6A',
+                        highlight: '#A5D6A7',
+                        offwhite: '#FAFAF7',
+                        charcoal: '#263238',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'custom': '6px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAF7;
+            color: #263238;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .botanical-bg {
+            position: relative;
+        }
+        .botanical-bg::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url('https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?w=1000&auto=format&fit=crop&q=60');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.025;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .botanical-bg > * {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Top Info Bar -->
+    <div class="bg-primary text-white text-xs py-2 px-4 md:px-8 flex flex-wrap justify-between items-center gap-2 z-50 relative">
+        <div class="flex items-center gap-4">
+            <span><i class="fa-solid fa-phone mr-1 text-highlight"></i> +91 98765 43210</span>
+            <span><i class="fa-solid fa-envelope mr-1 text-highlight"></i> info@shabnamnursery.com</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="hidden sm:inline"><i class="fa-solid fa-location-dot mr-1 text-highlight"></i> Kolkata, West Bengal, India</span>
+            <span class="font-medium tracking-wide bg-secondary px-2 py-0.5 rounded text-[10px]">Tagline: Symbol of Purity</span>
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="sticky-header" class="sticky top-0 z-40 w-full transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+            <!-- Logo & Brand Info -->
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="assets/images/logo.jpeg" alt="Shabnam Nursery Logo" class="h-12 w-12 object-cover rounded-custom border border-secondary" onerror="this.src='https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=100&auto=format&fit=crop&q=80'">
+                <div>
+                    <h1 class="text-xl font-bold text-primary leading-tight">Shabnam Nursery</h1>
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest font-semibold italic">Symbol of Purity</p>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Menu -->
+            <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-charcoal">
+                <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+                <a href="about.html" class="hover:text-primary transition-colors">About</a>
+                <a href="products.html" class="text-primary hover:text-secondary transition-colors relative after:content-[''] after:absolute after:left-0 after:bottom-[-4px] after:w-full after:h-0.5 after:bg-primary">Products</a>
+                <a href="index.html#achievements" class="hover:text-primary transition-colors">Achievements</a>
+                <a href="index.html#gallery" class="hover:text-primary transition-colors">Gallery</a>
+                <a href="index.html#videos" class="hover:text-primary transition-colors">Videos</a>
+                <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA Buttons -->
+            <div class="hidden md:flex items-center gap-3">
+                <a href="tel:+919876543210" class="flex items-center gap-2 text-sm font-semibold text-secondary hover:text-primary border border-secondary/30 px-4 py-2 rounded-custom transition-all hover:bg-secondary/5">
+                    <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20your%20plants." target="_blank" class="flex items-center gap-2 text-sm font-semibold text-white bg-green-600 hover:bg-green-700 px-4 py-2 rounded-custom shadow-md hover:shadow-lg transition-all">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+                </a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <button id="menu-btn" class="lg:hidden text-charcoal hover:text-primary focus:outline-none p-1" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Side Navigation Drawer -->
+        <div id="mobile-menu" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm transition-opacity duration-300 opacity-0 pointer-events-none lg:hidden">
+            <div class="absolute right-0 top-0 bottom-0 w-72 bg-white p-6 shadow-2xl transition-transform duration-300 translate-x-full flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-8">
+                        <span class="text-lg font-bold text-primary">Shabnam Nursery</span>
+                        <button id="close-menu-btn" class="text-charcoal hover:text-primary p-1">
+                            <i class="fa-solid fa-xmark text-2xl"></i>
+                        </button>
+                    </div>
+                    <nav class="flex flex-col gap-5 font-semibold text-charcoal">
+                        <a href="index.html" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">Home</a>
+                        <a href="about.html" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">About</a>
+                        <a href="products.html" class="text-primary pb-1 border-b border-gray-100">Products</a>
+                        <a href="index.html#achievements" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">Achievements</a>
+                        <a href="index.html#gallery" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">Gallery</a>
+                        <a href="index.html#videos" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">Videos</a>
+                        <a href="contact.html" class="hover:text-primary pb-1 border-b border-gray-100 transition-colors">Contact</a>
+                    </nav>
+                </div>
+                <div class="flex flex-col gap-3 mt-8">
+                    <a href="tel:+919876543210" class="flex items-center justify-center gap-2 w-full text-center font-bold text-secondary border border-secondary px-4 py-3 rounded-custom hover:bg-secondary/5 transition-all">
+                        <i class="fa-solid fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery" target="_blank" class="flex items-center justify-center gap-2 w-full text-center font-bold text-white bg-green-600 hover:bg-green-700 px-4 py-3 rounded-custom shadow-md transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="relative bg-charcoal text-white py-16 sm:py-24 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-charcoal/80 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=1600&auto=format&fit=crop&q=80" alt="Fruit farm" class="absolute inset-0 w-full h-full object-cover opacity-35">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center">
+            <span class="inline-block bg-accent/20 text-highlight font-semibold px-3 py-1 rounded-custom text-[11px] uppercase tracking-widest mb-3">Premium Varieties</span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">Complete Products Catalogue</h2>
+            <p class="text-gray-300 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed">Search through our diverse offerings of high-yield fruit trees, exotic imports, and local cultivars carefully raised by grafting masters.</p>
+        </div>
+    </section>
+
+    <!-- Products Search & Filter Section -->
+    <section class="py-12 bg-white border-b border-gray-100 botanical-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row gap-6 justify-between items-center">
+            <!-- Search & Sort Box -->
+            <div class="flex flex-wrap items-center gap-4 w-full md:max-w-2xl">
+                <div class="relative flex-1 min-w-[240px]">
+                    <input type="text" id="cat-search" placeholder="Search plant name, genus or category..." class="w-full pl-10 pr-4 py-2 border border-gray-300 focus:outline-none focus:border-primary text-sm rounded-custom bg-offwhite">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                </div>
+                <select id="cat-sort" class="px-4 py-2 border border-gray-300 focus:outline-none focus:border-primary text-sm rounded-custom bg-white">
+                    <option value="asc">Name: A to Z</option>
+                    <option value="desc">Name: Z to A</option>
+                </select>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap items-center gap-2">
+                <button class="cat-filter-btn active text-xs font-semibold px-4 py-2 rounded-custom transition-all bg-primary text-white" data-filter="all">All Items</button>
+                <button class="cat-filter-btn text-xs font-semibold px-4 py-2 rounded-custom transition-all bg-offwhite text-charcoal hover:bg-gray-100 border border-gray-200" data-filter="fruit">Fruits</button>
+                <button class="cat-filter-btn text-xs font-semibold px-4 py-2 rounded-custom transition-all bg-offwhite text-charcoal hover:bg-gray-100 border border-gray-200" data-filter="grafted">Grafted</button>
+                <button class="cat-filter-btn text-xs font-semibold px-4 py-2 rounded-custom transition-all bg-offwhite text-charcoal hover:bg-gray-100 border border-gray-200" data-filter="exotic">Exotics</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Grid Section -->
+    <section class="botanical-bg w-full">
+        <div class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product 1: Baramasi Jackfruit -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit grafted" data-name="Baramasi Vietnamese Kathal">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?w=600&auto=format&fit=crop&q=80" alt="Vietnamese Kathal" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Baramasi Vietnamese Kathal</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">High yield commercial jackfruit plant fruiting all year round.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Baramasi Vietnamese Kathal', 'High-yielding, sweet jackfruit plant that bears fruits throughout the year. Developed using advanced grafting techniques to guarantee production in compact spaces.', 'https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Baramasi%20Vietnamese%20Kathal." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Jamun King -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit grafted" data-name="Jamun King">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1527324688151-0e627063f2b1?w=600&auto=format&fit=crop&q=80" alt="Jamun King" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Jamun King</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Exemplary fruit size black plum. Fast adaptation to clay soils.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Jamun King', 'Grafted black plum tree producing big, juicy fruit with small seeds. Highly resistant to common plant infections.', 'https://images.unsplash.com/photo-1527324688151-0e627063f2b1?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Jamun%20King." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Longan -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit exotic" data-name="Longan">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&auto=format&fit=crop&q=80" alt="Longan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Longan (Dragon Eye)</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Exotic sweet tropical fruit similar to litchi. Highly aromatic cultivars.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Longan', 'Sweet exotic fruit related to Litchi. High demand commercial crop with excellent growth rate in hot climates.', 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Longan." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Dragon Fruit -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="exotic" data-name="Dragon Fruit">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600&auto=format&fit=crop&q=80" alt="Dragon Fruit" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Dragon Fruit</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Premium Vietnamese red flesh climber species. Low maintenance.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Dragon Fruit', 'Premium red flesh Vietnamese dragon fruit plant. Quick root establishment and low water requirements.', 'https://images.unsplash.com/photo-1628840042765-356cda07504e?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Dragon%20Fruit." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5: Miyazaki Mango -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit grafted exotic" data-name="Miyazaki Mango">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop&q=80" alt="Miyazaki Mango" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Miyazaki Mango</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Premium Japanese ruby-red mango with unparalleled brix levels.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Miyazaki Mango', 'World famous premium Japanese mango cultivar. Deep ruby red color and sweet taste.', 'https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Miyazaki%20Mango." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6: Guava VNR Bihi -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit grafted" data-name="Guava VNR Bihi">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop&q=80" alt="Guava VNR Bihi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Guava VNR Bihi</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Jumbo size crunchy white guava. Superior transport shelflife.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Guava VNR Bihi', 'Jumbo size crunchy white guava. Exceptionally popular among retail farmers due to its premium shelf life.', 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Guava%20VNR%20Bihi." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7: Litchi Muzaffarpur -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit grafted" data-name="Litchi">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&auto=format&fit=crop&q=80" alt="Litchi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Litchi (Muzaffarpur)</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Authentic Shahi Litchi layered plant blocks for sweet red pulps.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Litchi (Muzaffarpur)', 'Authentic Shahi Litchi layered plant blocks for sweet red pulps. Grafted from verified parent orchards.', 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Litchi." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8: Avocado Hass -->
+            <div class="cat-item-card bg-white border border-gray-100 rounded-custom overflow-hidden shadow-sm hover:shadow-md transition-all duration-300" data-category="fruit exotic" data-name="Avocado Hass">
+                <div class="aspect-[4/3] overflow-hidden relative group">
+                    <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=600&auto=format&fit=crop&q=80" alt="Avocado Hass" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                </div>
+                <div class="p-5">
+                    <h4 class="font-bold text-charcoal text-base mb-1">Avocado Hass</h4>
+                    <p class="text-xs text-gray-500 mb-4 line-clamp-2">Nutrient dense, premium butter fruit variety. Resistant cultivars.</p>
+                    <div class="flex items-center justify-between pt-3 border-t border-gray-100 gap-2">
+                        <button onclick="openModal('Avocado Hass', 'Nutrient dense, premium butter fruit variety. Tested grafts compatible with Indian summer conditions.', 'https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=600&auto=format&fit=crop&q=80')" class="text-xs font-bold text-primary hover:underline">Details</button>
+                        <a href="https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20Avocado%20Hass." target="_blank" class="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-custom"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-charcoal text-gray-300 pt-16 pb-8 border-t-4 border-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <!-- Brand & Tagline -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-2">
+                    <img src="assets/images/logo.jpeg" alt="Shabnam Nursery Logo" class="h-10 w-10 object-cover rounded-custom border border-white/20" onerror="this.src='https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=100&auto=format&fit=crop&q=80'">
+                    <span class="text-lg font-bold text-white uppercase tracking-wider">Shabnam Nursery</span>
+                </div>
+                <p class="text-xs text-gray-400 leading-relaxed italic">"Symbol of Purity"</p>
+                <p class="text-xs text-gray-400 leading-relaxed">Providing high-yield grafted varieties, exotic fruit plants, and agricultural assistance across regions.</p>
+                <div class="flex items-center gap-3 pt-2">
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-primary text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-primary text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-primary text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://wa.me/919876543210" class="w-8 h-8 rounded-full bg-white/5 hover:bg-primary text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-white text-xs font-extrabold uppercase tracking-widest border-l-2 border-primary pl-2 mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-xs">
+                    <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-primary transition-colors">About Us</a></li>
+                    <li><a href="products.html" class="hover:text-primary transition-colors">Products Catalog</a></li>
+                    <li><a href="index.html#gallery" class="hover:text-primary transition-colors">Nursery Gallery</a></li>
+                    <li><a href="index.html#videos" class="hover:text-primary transition-colors">Video Center</a></li>
+                    <li><a href="contact.html" class="hover:text-primary transition-colors">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Information -->
+            <div>
+                <h4 class="text-white text-xs font-extrabold uppercase tracking-widest border-l-2 border-primary pl-2 mb-6">Information</h4>
+                <ul class="space-y-3 text-xs">
+                    <li><a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                    <li><a href="terms.html" class="hover:text-primary transition-colors">Terms & Conditions</a></li>
+                    <li><a href="404.html" class="hover:text-primary transition-colors">404 Error Page</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Address -->
+            <div class="space-y-3 text-xs">
+                <h4 class="text-white text-xs font-extrabold uppercase tracking-widest border-l-2 border-primary pl-2 mb-6">Contact</h4>
+                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-primary"></i> <span>Botanical Garden Road, Shalimar, Howrah, West Bengal 711103</span></p>
+                <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-primary"></i> <span>+91 98765 43210</span></p>
+                <p class="flex items-center gap-2"><i class="fa-solid fa-envelope text-primary"></i> <span>info@shabnamnursery.com</span></p>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+            <p>&copy; 2026 Shabnam Nursery. All Rights Reserved.</p>
+            <p>Designed & Developed by <a href="#" class="text-primary hover:underline font-semibold">Pirox Studio</a></p>
+        </div>
+    </footer>
+
+    <!-- Details Modal Dialog -->
+    <div id="cat-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white rounded-custom max-w-lg w-full p-6 shadow-2xl relative border border-gray-100">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-charcoal p-1">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <img id="modal-img" src="" alt="" class="w-full h-48 object-cover rounded-custom mb-4 border border-gray-100">
+            <h4 id="modal-title" class="text-xl font-bold text-charcoal mb-2"></h4>
+            <p id="modal-desc" class="text-xs text-gray-500 leading-relaxed mb-6"></p>
+            <div class="flex gap-3">
+                <a id="modal-wa-btn" href="" target="_blank" class="flex-1 text-center bg-green-600 hover:bg-green-700 text-white font-bold py-2.5 rounded-custom transition-all text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Inquiry
+                </a>
+                <button onclick="closeModal()" class="border border-gray-300 hover:bg-gray-50 text-charcoal font-bold px-5 py-2.5 rounded-custom transition-all text-xs uppercase tracking-wider">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuContent = mobileMenu.querySelector('div');
+
+        function openMenu() {
+            mobileMenu.classList.remove('pointer-events-none', 'opacity-0');
+            mobileMenuContent.classList.remove('translate-x-full');
+        }
+
+        function closeMenu() {
+            mobileMenu.classList.add('pointer-events-none', 'opacity-0');
+            mobileMenuContent.classList.add('translate-x-full');
+        }
+
+        menuBtn.addEventListener('click', openMenu);
+        closeMenuBtn.addEventListener('click', closeMenu);
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) closeMenu();
+        });
+
+        // Search, Filters & Sorting logic
+        const catSearch = document.getElementById('cat-search');
+        const catSort = document.getElementById('cat-sort');
+        const catFilters = document.querySelectorAll('.cat-filter-btn');
+        const grid = document.getElementById('catalog-grid');
+        let items = Array.from(document.querySelectorAll('.cat-item-card'));
+
+        function processGrid() {
+            const query = catSearch.value.toLowerCase().trim();
+            const activeFilter = document.querySelector('.cat-filter-btn.active').getAttribute('data-filter');
+            const sortVal = catSort.value;
+
+            // Sorting logic
+            items.sort((a, b) => {
+                const nameA = a.getAttribute('data-name').toLowerCase();
+                const nameB = b.getAttribute('data-name').toLowerCase();
+                return sortVal === 'asc' ? nameA.localeCompare(nameB) : nameB.localeCompare(nameA);
+            });
+
+            // Re-render sorting list order
+            items.forEach(item => grid.appendChild(item));
+
+            // Filtering logic
+            items.forEach(card => {
+                const categories = card.getAttribute('data-category').split(' ');
+                const title = card.getAttribute('data-name').toLowerCase();
+                const desc = card.querySelector('p').textContent.toLowerCase();
+
+                const matchesFilter = (activeFilter === 'all' || categories.includes(activeFilter));
+                const matchesSearch = (title.includes(query) || desc.includes(query));
+
+                if (matchesFilter && matchesSearch) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        catFilters.forEach(btn => {
+            btn.addEventListener('click', () => {
+                catFilters.forEach(b => b.classList.remove('active', 'bg-primary', 'text-white'));
+                catFilters.forEach(b => b.classList.add('bg-offwhite', 'text-charcoal', 'border-gray-200'));
+                btn.classList.add('active', 'bg-primary', 'text-white');
+                btn.classList.remove('bg-offwhite', 'text-charcoal', 'border-gray-200');
+                processGrid();
+            });
+        });
+
+        catSearch.addEventListener('input', processGrid);
+        catSort.addEventListener('change', processGrid);
+
+        // Product Modal Functions
+        const cModal = document.getElementById('cat-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDesc = document.getElementById('modal-desc');
+        const modalImg = document.getElementById('modal-img');
+        const modalWaBtn = document.getElementById('modal-wa-btn');
+
+        function openModal(title, description, imgUrl) {
+            modalTitle.textContent = title;
+            modalDesc.textContent = description;
+            modalImg.src = imgUrl;
+            modalWaBtn.href = `https://wa.me/919876543210?text=Hello%20Shabnam%20Nursery,%20I%20am%20interested%20in%20inquiring%20about%20${encodeURIComponent(title)}.`;
+            cModal.classList.remove('hidden');
+            cModal.classList.add('flex');
+        }
+
+        function closeModal() {
+            cModal.classList.add('hidden');
+            cModal.classList.remove('flex');
+        }
+
+        cModal.addEventListener('click', (e) => {
+            if (e.target === cModal) closeModal();
+        });
+
+        // Header Scroll Shadow
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('sticky-header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md', 'py-2');
+                header.classList.remove('shadow-sm', 'py-3');
+            } else {
+                header.classList.add('shadow-sm', 'py-3');
+                header.classList.remove('shadow-md', 'py-2');
+            }
+        });
+    </script>
+</body>
+</html>
